@@ -20,17 +20,16 @@ async function checkTabs() {
             if (groups.length) {
                 await chrome.tabs.group({ groupId: groups[0].id, tabIds: oldTabs });
             } else {
-                const groupdId = await chrome.tabs.group({
+                const groupId = await chrome.tabs.group({
                     tabIds: oldTabs,
                     createProperties: { windowId: win.id }
                 });
-                await chrome.tabGroups.update(groupdId, { title: "old", color: "red" });
+                await chrome.tabGroups.update(groupId, { title: "old", color: "red" });
             }
         }
         if(freshTabs.length){
             await chrome.tabs.ungroup(freshTabs);
         }
-        console.log(oldTabs);
     }
 }
 
@@ -49,6 +48,13 @@ chrome.tabs.onActivated.addListener((activeInfo) => {
     setTimeout(() => releaseTab(activeInfo), 300);
 });
 chrome.storage.onChanged.addListener(checkTabs);
-checkTabs();
-chrome.alarms.create("check", { periodInMinutes: 1 });
+
+function start(){
+    chrome.alarms.create("check", { periodInMinutes: 1 });
+    checkTabs();
+}
+
+
+chrome.runtime.onInstalled.addListener(start);
+chrome.runtime.onStartUp.addListener(start);
 chrome.alarms.onAlarm.addListener(checkTabs);
