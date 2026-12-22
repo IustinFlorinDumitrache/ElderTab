@@ -1,13 +1,20 @@
 {
     "manifest_version": 3,
-    "name": "eldertab",
-    "version": "0.1",
+    "name": "ElderTab: Old Tab Highlighter",
+    "version": "1.0",
+    "minimum_chrome_version": "121",
     "permissions": ["tabGroups", "alarms", "storage"],
+    "description" :"Groups tabs that you haven't used in a while into a red group. Choose how long a tab can sit unused right from the popup.",
     "action": {
         "default_popup": "popup.html"
+    },
+    "icons":{
+        "16": "icon16.png",
+        "32": "icon32.png",
+        "48": "icon48.png",
+        "128": "icon128.png"
     },
     "background":{
         "service_worker": "background.js"
     }
-    
 }
