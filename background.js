@@ -56,5 +56,5 @@ function start(){
 
 
 chrome.runtime.onInstalled.addListener(start);
-chrome.runtime.onStartUp.addListener(start);
+chrome.runtime.onStartup.addListener(start);
 chrome.alarms.onAlarm.addListener(checkTabs);
