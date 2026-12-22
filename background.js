@@ -1,12 +1,12 @@
 async function checkTabs() {
     const windows = await chrome.windows.getAll({populate: true, windowTypes: ["normal"]});
-    
+    const settings = await chrome.storage.sync.get({minutes: 60});
     for(const win of windows){
     const oldTabs = [];
 
     for(const tab of win.tabs){
         const minutes = Math.round((Date.now() - tab.lastAccessed) / 60000);
-        if(!tab.active && minutes >= 1 && !tab.pinned && tab.groupId === -1){
+        if(!tab.active && minutes >= settings.minutes && !tab.pinned && tab.groupId === -1){
             oldTabs.push(tab.id);
         }
     }

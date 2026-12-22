@@ -2,7 +2,10 @@
     "manifest_version": 3,
     "name": "eldertab",
     "version": "0.1",
-    "permissions": ["tabGroups", "alarms"],
+    "permissions": ["tabGroups", "alarms", "storage"],
+    "action": {
+        "default_popup": "popup.html"
+    },
     "background":{
         "service_worker": "background.js"
     }
