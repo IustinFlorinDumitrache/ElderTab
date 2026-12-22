@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "eldertab",
     "version": "0.1",
-    "permisions": ["tabGroups"],
+    "permissions": ["tabGroups", "alarms"],
     "background":{
         "service_worker": "background.js"
     }
