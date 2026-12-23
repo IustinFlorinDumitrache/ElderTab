@@ -17,6 +17,11 @@ It' s a chrome extension that moves tabs you haven't used in a while into a red 
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select the project folder.
 
+## Chrome Web Store
+
+It just got published on the official Chrome Web Store!!! 
+![Check it Out!](https://chromewebstore.google.com/detail/eldertab-old-tab-highligh/hmmfbkokdefenohkbmncjkgdicmmbohn)
+
 Requires Chrome 121 or newer.
 
 ## How it works
