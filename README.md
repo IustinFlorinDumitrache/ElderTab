@@ -20,7 +20,7 @@ It' s a chrome extension that moves tabs you haven't used in a while into a red 
 ## Chrome Web Store
 
 It just got published on the official Chrome Web Store!!! 
-![Check it Out!](https://chromewebstore.google.com/detail/eldertab-old-tab-highligh/hmmfbkokdefenohkbmncjkgdicmmbohn)
+[Check it Out!][https://chromewebstore.google.com/detail/eldertab-old-tab-highligh/hmmfbkokdefenohkbmncjkgdicmmbohn]
 
 Requires Chrome 121 or newer.
 
